@@ -1,0 +1,12 @@
+# Example override written for this portfolio, using a public app.
+# It shows the pattern: AutoPkg downloads from the vendor, builds the package
+# and uploads it to Jamf, where it waits for the quarterly release.
+# Parent recipe name and identifiers are illustrative; check the community recipe you use.
+Identifier: local.jamf.GoogleChrome
+ParentRecipe: com.github.example.jamf.GoogleChrome
+Input:
+  NAME: Google Chrome
+  CATEGORY: Browsers
+  POLICY_CATEGORY: Testing
+  GROUP_NAME: Sandbox Macs
+  SELF_SERVICE_DESCRIPTION: Approved web browser

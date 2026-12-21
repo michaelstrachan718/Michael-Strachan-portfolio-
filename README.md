@@ -32,6 +32,17 @@ This detector finds people who hold access that should never be combined. It run
 ./03_Project_RBAC_Governance/scripts/Find-SodConflicts.ps1 | Format-Table Severity, RuleId, User, Conflict
 ```
 
+## Case studies from real work
+
+Projects I delivered in a large New York City health system, written up with the decisions behind them. [Read the case studies](case-studies/README.md).
+
+| Case study | Result |
+|---|---|
+| [Scaling MobileIron](case-studies/01_MobileIron_Enterprise_Scale/README.md) | About 100 to 36,000+ devices in six months, about 90% adoption |
+| [Moving macOS to Jamf](case-studies/02_Jamf_macOS_Migration/README.md) | About 15,000 devices moved with no wipes; quarterly release train |
+| [SailPoint role design](case-studies/03_SailPoint_Role_Design/README.md) | Tiered roles built from manager interviews |
+| [Duo MFA operations](case-studies/04_Duo_MFA_Operations/README.md) | Second engineer for the platform; wrote the support knowledge base |
+
 ## How the projects fit together
 
 ```mermaid
@@ -115,6 +126,7 @@ Michael-Strachan-portfolio-
 ├── 01_Project_Zero_Trust          Conditional Access policies, scripts, KQL
 ├── 02_Project_Enterprise_SSO      SAML onboarding, SCIM mapping, runbook
 ├── 03_Project_RBAC_Governance     PIM, access reviews, separation of duties
+├── case-studies                   Write ups of real projects
 ├── data                           Fictional users and groups
 ├── docs                           Lab setup and control mapping
 ├── shared                         Graph helper module and lab builder

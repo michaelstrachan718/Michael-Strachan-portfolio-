@@ -1,0 +1,5 @@
+Team,Tier,Builds on,Groups added,Who gets it
+Pharmacy,Base,None,SG-Pharm-SharedDrive; SG-Pharm-MedReference; SG-Pharm-Mailbox,Everyone on the team
+Pharmacy,Tier 1,Base,SG-Pharm-Inventory; SG-Pharm-OrderVerify,Pharmacists and senior technicians
+Pharmacy,Tier 2,Tier 1,SG-Pharm-ControlledReports; SG-Pharm-PurchaseApprove,Supervisors
+Pharmacy,Full access,Tier 2,SG-Pharm-TeamAdmin; SG-Pharm-AllReports,Pharmacy leadership
