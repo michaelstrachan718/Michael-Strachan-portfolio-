@@ -1,6 +1,6 @@
 # Case study 3: Tiered role design in SailPoint IdentityIQ
 
-[Back to case studies](../README.md)
+[Back to portfolio](../README.md)
 
 | | |
 |---|---|

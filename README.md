@@ -34,14 +34,14 @@ This detector finds people who hold access that should never be combined. It run
 
 ## Case studies from real work
 
-Projects I delivered in a large New York City health system, written up with the decisions behind them. [Read the case studies](case-studies/README.md).
+Projects I delivered in a large New York City health system, written up with the decisions behind them. [Overview of all case studies](docs/CASE_STUDIES.md).
 
 | Case study | Result |
 |---|---|
-| [Scaling MobileIron](case-studies/01_MobileIron_Enterprise_Scale/README.md) | About 100 to 36,000+ devices in six months, about 90% adoption |
-| [Moving macOS to Jamf](case-studies/02_Jamf_macOS_Migration/README.md) | About 15,000 devices moved with no wipes; quarterly release train |
-| [SailPoint role design](case-studies/03_SailPoint_Role_Design/README.md) | Tiered roles built from manager interviews |
-| [Duo MFA operations](case-studies/04_Duo_MFA_Operations/README.md) | Second engineer for the platform; wrote the support knowledge base |
+| [Scaling MobileIron](04_Case_Study_MobileIron_Scale/README.md) | About 100 to 36,000+ devices in six months, about 90% adoption |
+| [Moving macOS to Jamf](05_Case_Study_Jamf_Migration/README.md) | About 15,000 devices moved with no wipes; quarterly release train |
+| [SailPoint role design](06_Case_Study_SailPoint_Roles/README.md) | Tiered roles built from manager interviews |
+| [Duo MFA operations](07_Case_Study_Duo_MFA/README.md) | Second engineer for the platform; wrote the support knowledge base |
 
 ## How the projects fit together
 
@@ -126,7 +126,10 @@ Michael-Strachan-portfolio-
 ├── 01_Project_Zero_Trust          Conditional Access policies, scripts, KQL
 ├── 02_Project_Enterprise_SSO      SAML onboarding, SCIM mapping, runbook
 ├── 03_Project_RBAC_Governance     PIM, access reviews, separation of duties
-├── case-studies                   Write ups of real projects
+├── 04_Case_Study_MobileIron_Scale  Real project: 100 to 36,000+ devices
+├── 05_Case_Study_Jamf_Migration    Real project: macOS move, releases, patching
+├── 06_Case_Study_SailPoint_Roles   Real project: tiered role design
+├── 07_Case_Study_Duo_MFA           Real project: MFA operations
 ├── data                           Fictional users and groups
 ├── docs                           Lab setup and control mapping
 ├── shared                         Graph helper module and lab builder

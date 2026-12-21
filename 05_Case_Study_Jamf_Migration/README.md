@@ -1,6 +1,6 @@
 # Case study 2: Moving the macOS fleet to Jamf
 
-[Back to case studies](../README.md)
+[Back to portfolio](../README.md)
 
 | | |
 |---|---|

@@ -1,6 +1,6 @@
 # Case study 4: Running Duo MFA at hospital scale
 
-[Back to case studies](../README.md)
+[Back to portfolio](../README.md)
 
 | | |
 |---|---|
@@ -33,7 +33,7 @@ Each article gave the service desk a clear fix to try before escalating. See the
 
 ## The move to Entra ID
 
-I was part of the team that migrated MFA from Duo to Entra ID and Microsoft Authenticator. That work connects directly to the Conditional Access lab in [Project 1](../../01_Project_Zero_Trust/README.md).
+I was part of the team that migrated MFA from Duo to Entra ID and Microsoft Authenticator. That work connects directly to the Conditional Access lab in [Project 1](../01_Project_Zero_Trust/README.md).
 
 ## Files
 

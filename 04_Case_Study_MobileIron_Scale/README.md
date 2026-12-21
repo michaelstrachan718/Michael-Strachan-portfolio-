@@ -1,6 +1,6 @@
 # Case study 1: Scaling MobileIron from about 100 to 36,000+ devices
 
-[Back to case studies](../README.md)
+[Back to portfolio](../README.md)
 
 | | |
 |---|---|

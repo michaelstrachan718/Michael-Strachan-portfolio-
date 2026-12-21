@@ -8,9 +8,9 @@ These write ups describe projects I delivered over 14 years in a large New York 
 
 | # | Case study | Area | My role |
 |---|---|---|---|
-| 1 | [Scaling MobileIron from about 100 to 36,000+ devices](01_MobileIron_Enterprise_Scale/README.md) | Mobility, UEM | Led the evaluation, design and rollout |
-| 2 | [Moving the macOS fleet to Jamf](02_Jamf_macOS_Migration/README.md) | Endpoint, patching | macOS subject matter expert, led the migration |
-| 3 | [Tiered role design in SailPoint IdentityIQ](03_SailPoint_Role_Design/README.md) | Identity governance | Built the role profiles |
-| 4 | [Running Duo MFA at hospital scale](04_Duo_MFA_Operations/README.md) | Authentication | Second engineer on the platform |
+| 1 | [Scaling MobileIron from about 100 to 36,000+ devices](../04_Case_Study_MobileIron_Scale/README.md) | Mobility, UEM | Led the evaluation, design and rollout |
+| 2 | [Moving the macOS fleet to Jamf](../05_Case_Study_Jamf_Migration/README.md) | Endpoint, patching | macOS subject matter expert, led the migration |
+| 3 | [Tiered role design in SailPoint IdentityIQ](../06_Case_Study_SailPoint_Roles/README.md) | Identity governance | Built the role profiles |
+| 4 | [Running Duo MFA at hospital scale](../07_Case_Study_Duo_MFA/README.md) | Authentication | Second engineer on the platform |
 
 Coming next: CyberArk privileged access and PrinterLogic print architecture.
