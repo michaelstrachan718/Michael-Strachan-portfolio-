@@ -14,5 +14,4 @@ These write ups describe projects I delivered over 14 years in a large New York 
 | 4 | [Running Duo MFA at hospital scale](../07_Case_Study_Duo_MFA/README.md) | Authentication | Second engineer on the platform |
 
 | 5 | [Privileged access with CyberArk](../08_Case_Study_CyberArk_PAM/README.md) | Privileged access | Built safes, supported users |
-
-Coming next: PrinterLogic print architecture.
+| 6 | [Hospital printing with PrinterLogic](../09_Case_Study_PrinterLogic_Print/README.md) | Endpoint, print | Administrator and vendor lead |
