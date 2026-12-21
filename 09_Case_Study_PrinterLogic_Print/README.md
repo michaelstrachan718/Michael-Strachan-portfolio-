@@ -7,7 +7,7 @@
 | **Platform** | Vasion PrinterLogic, integrated with Imprivata badge sign in and Epic |
 | **Fleet** | About 15,000 printers, multifunction and standard |
 | **Environment** | Academic health system, HIPAA regulated |
-| **My role** | PrinterLogic administrator and the hospital's main contact with the vendor for three years; Imprivata integration lead |
+| **My role** | Principal solutions architect for PrinterLogic and the hospital's main contact with the vendor for three years; Imprivata integration lead |
 
 ## The problem
 
