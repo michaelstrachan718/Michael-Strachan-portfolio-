@@ -1,0 +1,9 @@
+# Never commit tenant exports or secrets
+*.pfx
+*.pem
+*.key
+*.cer
+.env
+*.local.json
+exports/
+.DS_Store

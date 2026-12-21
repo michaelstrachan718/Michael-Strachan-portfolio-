@@ -1,0 +1,7 @@
+Job function,Entra role,Access type,Max activation,Approval,Review cycle,Reason
+Service desk,Helpdesk Administrator,Eligible,8 hours,No,Quarterly,Resets passwords for non admin users only
+Identity operations,User Administrator,Eligible,4 hours,No,Quarterly,Manages users and groups
+Application team,Application Administrator,Eligible,2 hours,Yes,Quarterly,Can add credentials to apps so it is treated as high impact
+Security operations,Security Reader,Active,Not applicable,No,Semiannual,Read only monitoring
+Audit,Global Reader,Eligible,8 hours,No,Semiannual,Read only evidence collection
+Emergency access,Global Administrator,Active,Not applicable,No,Monthly sign in test,Two cloud only accounts that must work when PIM does not

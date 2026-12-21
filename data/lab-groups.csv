@@ -1,0 +1,8 @@
+DisplayName,Description,RoleAssignable
+SG-IAM-BreakGlass,Emergency access accounts excluded from every Conditional Access policy,true
+SG-CA-Pilot,Pilot ring for Conditional Access enforcement,false
+SG-APP-SamlToolkit-Users,Grants sign in to the SAML test application,false
+SG-ROLE-Helpdesk-Eligible,Eligible for Helpdesk Administrator through PIM,true
+SG-ROLE-AppAdmin-Eligible,Eligible for Application Administrator through PIM,true
+SG-ROLE-UserAdmin-Eligible,Eligible for User Administrator through PIM,true
+SG-PIM-Approvers,Approves activation of high impact roles,true

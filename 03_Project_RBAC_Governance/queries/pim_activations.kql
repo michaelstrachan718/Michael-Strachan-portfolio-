@@ -1,0 +1,7 @@
+// Every PIM role activation in the last 30 days, with the reason given.
+AuditLogs
+| where TimeGenerated > ago(30d)
+| where LoggedByService == "PIM" and OperationName has "PIM activation"
+| extend Actor = tostring(InitiatedBy.user.userPrincipalName), Role = tostring(TargetResources[0].displayName)
+| project TimeGenerated, Actor, Role, OperationName, Result, ResultReason
+| order by TimeGenerated desc

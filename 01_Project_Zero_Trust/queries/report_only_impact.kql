@@ -1,0 +1,9 @@
+// What would each report only policy have done over the last 14 days?
+// Review every reportOnlyFailure and reportOnlyInterrupted row before enforcement.
+SigninLogs
+| where TimeGenerated > ago(14d)
+| mv-expand Policy = ConditionalAccessPolicies
+| extend PolicyName = tostring(Policy.displayName), Result = tostring(Policy.result)
+| where Result in ("reportOnlyFailure", "reportOnlyInterrupted")
+| summarize SignIns = count(), Users = dcount(UserPrincipalName), Apps = make_set(AppDisplayName, 10) by PolicyName, Result
+| order by SignIns desc

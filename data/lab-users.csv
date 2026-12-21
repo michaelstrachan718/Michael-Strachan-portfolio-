@@ -1,0 +1,8 @@
+MailNickname,DisplayName,Department,JobTitle,Groups
+ava.reyes,Ava Reyes,Clinical,Registered Nurse,SG-CA-Pilot;SG-APP-SamlToolkit-Users
+ben.okafor,Ben Okafor,Finance,Accounts Payable Analyst,SG-CA-Pilot;SG-APP-SamlToolkit-Users
+carla.nguyen,Carla Nguyen,IT,Service Desk Analyst,SG-CA-Pilot;SG-ROLE-Helpdesk-Eligible
+dev.patel,Dev Patel,IT,Application Administrator,SG-CA-Pilot;SG-ROLE-AppAdmin-Eligible
+elena.rossi,Elena Rossi,IT,Identity Engineer,SG-CA-Pilot;SG-ROLE-UserAdmin-Eligible
+frank.hill,Frank Hill,Security,Security Manager,SG-PIM-Approvers
+grace.kim,Grace Kim,HR,HR Specialist,SG-CA-Pilot

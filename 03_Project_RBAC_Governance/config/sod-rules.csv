@@ -1,0 +1,5 @@
+RuleId,EntitlementA,EntitlementB,Severity,Risk
+SOD-01,AP-CreateVendor,AP-ApprovePayment,High,One person could create a fake vendor and pay it
+SOD-02,HR-CreateEmployee,PAY-RunPayroll,High,One person could create and pay a ghost employee
+SOD-03,IAM-GrantAccess,IAM-CertifyAccess,High,One person could grant access and then approve it in the review
+SOD-04,DEV-CommitCode,OPS-DeployProduction,Medium,Changes could reach production with no second person

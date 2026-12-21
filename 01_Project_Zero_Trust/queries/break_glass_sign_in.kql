@@ -1,0 +1,6 @@
+// Alert on every break glass sign in, successful or not. Run every 5 minutes, severity high.
+// Replace the values with the object IDs of the emergency accounts.
+let BreakGlassIds = dynamic(["<object-id-1>", "<object-id-2>"]);
+SigninLogs
+| where UserId in (BreakGlassIds)
+| project TimeGenerated, UserPrincipalName, IPAddress, Location, AppDisplayName, ResultType, ResultDescription

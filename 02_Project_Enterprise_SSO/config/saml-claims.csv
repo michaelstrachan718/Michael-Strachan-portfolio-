@@ -1,0 +1,6 @@
+Claim,Source attribute,Why the app needs it
+Unique User Identifier (Name ID),user.userprincipalname,Primary key for the user in the app
+emailaddress,user.mail,Notifications
+givenname,user.givenname,Display name
+surname,user.surname,Display name
+groups,Groups assigned to the application,Role mapping inside the app without exposing every group the user is in

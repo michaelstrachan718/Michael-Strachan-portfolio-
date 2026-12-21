@@ -1,0 +1,7 @@
+// Who still uses legacy authentication? Clear this list before CA003 is enforced.
+union isfuzzy=true SigninLogs, AADNonInteractiveUserSignInLogs
+| where TimeGenerated > ago(30d)
+| where ClientAppUsed !in ("Browser", "Mobile Apps and Desktop clients") and isnotempty(ClientAppUsed)
+| summarize Attempts = count(), Successes = countif(ResultType == "0"), LastSeen = max(TimeGenerated)
+    by UserPrincipalName, ClientAppUsed, AppDisplayName
+| order by Successes desc, Attempts desc

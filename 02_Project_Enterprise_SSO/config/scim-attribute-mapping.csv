@@ -1,0 +1,8 @@
+Entra ID source,SCIM target,Matching,Notes
+userPrincipalName,userName,Yes (precedence 1),Must be unique and stable
+"Switch([IsSoftDeleted], , ""False"", ""True"", ""True"", ""False"")",active,No,Disables the account in the app when the user leaves scope or is deleted
+mail,"emails[type eq ""work""].value",No,
+givenName,name.givenName,No,
+surname,name.familyName,No,
+department,urn:ietf:params:scim:schemas:extension:enterprise:2.0:User:department,No,Drives authorization in some apps
+manager,urn:ietf:params:scim:schemas:extension:enterprise:2.0:User:manager,No,Reference attribute

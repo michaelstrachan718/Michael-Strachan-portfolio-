@@ -1,0 +1,9 @@
+{
+  "roles": [
+    { "name": "Helpdesk Administrator", "templateId": "729827e3-9c14-49f7-bb1b-9608f156bbb8", "eligibleGroup": "SG-ROLE-Helpdesk-Eligible", "maxActivation": "PT8H", "requireTicket": true, "requireApproval": false },
+    { "name": "User Administrator", "templateId": "fe930be7-5e62-47db-91af-98c3a49a38b1", "eligibleGroup": "SG-ROLE-UserAdmin-Eligible", "maxActivation": "PT4H", "requireTicket": true, "requireApproval": false },
+    { "name": "Application Administrator", "templateId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3", "eligibleGroup": "SG-ROLE-AppAdmin-Eligible", "maxActivation": "PT2H", "requireTicket": true, "requireApproval": true }
+  ],
+  "approverGroup": "SG-PIM-Approvers",
+  "eligibilityDuration": "P180D"
+}

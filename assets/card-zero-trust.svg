@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Zero Trust and Conditional Access. 8 policies as code Report only first, lockout guard"><rect width="400" height="300" rx="14" fill="#14264A"/>
+<rect x="28" y="50" width="26" height="50" rx="6" fill="#F2B84B"/><rect x="70" y="40" width="26" height="70" rx="6" fill="#5C78B0"/><rect x="112" y="50" width="26" height="50" rx="6" fill="#5C78B0"/><rect x="154" y="40" width="26" height="70" rx="6" fill="#5C78B0"/><rect x="196" y="50" width="26" height="50" rx="6" fill="#5C78B0"/><rect x="238" y="40" width="26" height="70" rx="6" fill="#5C78B0"/><rect x="280" y="50" width="26" height="50" rx="6" fill="#5C78B0"/><rect x="322" y="40" width="26" height="70" rx="6" fill="#5C78B0"/>
+<text x="28" y="170" font-family="Calibri, Carlito, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFF">Zero Trust and</text>
+<text x="28" y="204" font-family="Calibri, Carlito, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFF">Conditional Access</text>
+<text x="28" y="240" font-family="Calibri, Carlito, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#B9C8E6">8 policies as code</text>
+<text x="28" y="266" font-family="Calibri, Carlito, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#B9C8E6">Report only first, lockout guard</text>
+</svg>

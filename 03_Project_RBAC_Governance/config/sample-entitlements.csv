@@ -1,0 +1,10 @@
+User,Department,Entitlement
+ben.okafor,Finance,AP-CreateVendor
+ben.okafor,Finance,AP-ApprovePayment
+grace.kim,HR,HR-CreateEmployee
+elena.rossi,IT,IAM-GrantAccess
+elena.rossi,IT,IAM-CertifyAccess
+dev.patel,IT,DEV-CommitCode
+dev.patel,IT,OPS-DeployProduction
+carla.nguyen,IT,DEV-CommitCode
+ava.reyes,Clinical,EHR-ViewChart
