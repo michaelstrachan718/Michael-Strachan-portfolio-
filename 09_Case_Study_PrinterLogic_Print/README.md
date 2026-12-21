@@ -40,6 +40,7 @@ flowchart LR
 | A separate driver library for multifunction printers | Their extra features, like scanning and secure release, need their own drivers |
 | A knowledge base of common issues | The service desk could fix routine problems without escalating |
 | Support documentation for every fix | Anyone could follow the same steps and get the same result |
+| A white glove channel for leadership and VIPs | A dedicated shared mailbox, read by the printer admins and our leadership, so urgent requests from executives were handled even faster |
 
 ## Working with the vendor
 
