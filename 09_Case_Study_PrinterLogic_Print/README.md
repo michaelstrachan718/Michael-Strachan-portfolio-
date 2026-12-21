@@ -7,7 +7,11 @@
 | **Platform** | Vasion PrinterLogic, integrated with Imprivata badge sign in and Epic |
 | **Fleet** | About 15,000 printers, multifunction and standard |
 | **Environment** | Academic health system, HIPAA regulated |
-| **My role** | Principal solutions architect for PrinterLogic and the hospital's main contact with the vendor for three years; Imprivata integration lead |
+| **My role** | Senior technical specialist assigned to the printing group, who grew into its principal solutions architect; main vendor contact for three years; Imprivata integration lead |
+
+## How I got here
+
+I joined the printing group as a senior technical specialist. I learned the platform from a less senior colleague who already knew it well, then built on that foundation to design a whole new way of working for hospital printing. That is how I became the group's principal solutions architect.
 
 ## The problem
 
