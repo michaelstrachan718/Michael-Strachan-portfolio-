@@ -41,6 +41,7 @@ Projects I delivered in a large New York City health system, written up with the
 | [Scaling MobileIron](04_Case_Study_MobileIron_Scale/README.md) | About 100 to 36,000+ devices in six months, about 90% adoption |
 | [Moving macOS to Jamf](05_Case_Study_Jamf_Migration/README.md) | About 15,000 devices moved with no wipes; quarterly release train |
 | [SailPoint role design](06_Case_Study_SailPoint_Roles/README.md) | Tiered roles built from manager interviews |
+| [CyberArk privileged access](08_Case_Study_CyberArk_PAM/README.md) | Safes with three accounts per system; support runbook |
 | [Duo MFA operations](07_Case_Study_Duo_MFA/README.md) | Second engineer for the platform; wrote the support knowledge base |
 
 ## How the projects fit together
@@ -130,6 +131,7 @@ Michael-Strachan-portfolio-
 ├── 05_Case_Study_Jamf_Migration    Real project: macOS move, releases, patching
 ├── 06_Case_Study_SailPoint_Roles   Real project: tiered role design
 ├── 07_Case_Study_Duo_MFA           Real project: MFA operations
+├── 08_Case_Study_CyberArk_PAM      Real project: privileged access
 ├── data                           Fictional users and groups
 ├── docs                           Lab setup and control mapping
 ├── shared                         Graph helper module and lab builder

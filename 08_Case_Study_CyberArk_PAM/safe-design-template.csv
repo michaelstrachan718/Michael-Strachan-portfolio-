@@ -1,0 +1,7 @@
+Safe,System,Account,Account type,Who can use it,Notes
+SAFE-EHR-Prod,EHR application servers,svc-ehr-admin01,Primary admin,EHR server team,Daily administration
+SAFE-EHR-Prod,EHR application servers,svc-ehr-admin02,Backup admin,EHR server team,Used if the primary is locked or failing
+SAFE-EHR-Prod,EHR application servers,ehr-breakglass,Break glass,Approved emergency use only,Every use reviewed
+SAFE-Lab-DB,Laboratory database,svc-labdb-admin01,Primary admin,Database team,Daily administration
+SAFE-Lab-DB,Laboratory database,svc-labdb-admin02,Backup admin,Database team,Used if the primary is locked or failing
+SAFE-Lab-DB,Laboratory database,labdb-breakglass,Break glass,Approved emergency use only,Every use reviewed

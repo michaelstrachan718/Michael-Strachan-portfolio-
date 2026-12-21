@@ -13,4 +13,6 @@ These write ups describe projects I delivered over 14 years in a large New York 
 | 3 | [Tiered role design in SailPoint IdentityIQ](../06_Case_Study_SailPoint_Roles/README.md) | Identity governance | Built the role profiles |
 | 4 | [Running Duo MFA at hospital scale](../07_Case_Study_Duo_MFA/README.md) | Authentication | Second engineer on the platform |
 
-Coming next: CyberArk privileged access and PrinterLogic print architecture.
+| 5 | [Privileged access with CyberArk](../08_Case_Study_CyberArk_PAM/README.md) | Privileged access | Built safes, supported users |
+
+Coming next: PrinterLogic print architecture.
